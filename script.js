@@ -287,6 +287,9 @@ document.addEventListener('DOMContentLoaded', () => {
             logMessage.textContent += "\n(Paused)";
         }
     }
+    
+    // --- THIS IS THE NEW LINE THAT FIXES THE BUTTON ---
+    pauseBtn.addEventListener('click', pauseAutoPlay);
 
     function populateStartVertexList() {
         startVertexInput.innerHTML = '';
