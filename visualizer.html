@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph Traversal Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="visualizer-title">Graph Traversal Visualizer</h1>
+
+    <div class="main-visualizer-container">
+        <canvas id="graph-canvas" width="800" height="500"></canvas>
+
+        <div class="auxiliary-panels">
+            <div class="panel controls-panel">
+            <h3>Controls</h3>
+            <div class="button-group">
+
+<label for="start-vertex-input">Start Vertex:</label>
+<select id="start-vertex-input">
+    </select>
+
+                <hr>
+
+                <button id="start-auto-btn">Start Auto-Play</button>
+                <button id="pause-btn">Pause</button>
+                <button id="prev-step-btn">Previous Step</button>
+                <button id="next-step-btn">Next Step</button>
+                <button id="regenerate-graph-btn" class="danger-btn">Regenerate Graph</button>
+                
+                <hr>
+                
+                <label for="animation-speed">Animation Speed:</label>
+                <input type="range" id="animation-speed" min="100" max="2000" value="1600" step="100">
+            </div>
+        </div>
+
+            <div class="panel node-status-panel">
+                <h3>Node Status (Visited Array)</h3>
+                <div id="node-status-display" class="node-status-box">
+                    </div>
+            </div>
+            
+            <div class="panel datastructure-panel">
+                <h3>Queue / Stack</h3>
+                <div id="queue-stack-display" class="data-structure-box">
+                    </div>
+            </div>
+
+            <div class="panel log-panel">
+                <h3>Log</h3>
+                <div id="log-message" class="log-box">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Made by Hardik Jindal (Roll No. 2024UCA1878)
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

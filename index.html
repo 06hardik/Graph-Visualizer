@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph Visualizer - Welcome</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="welcome-container">
+        <h1>Welcome to the Graph Traversal Visualizer</h1>
+        <p>Choose your preferences to start:</p>
+
+        <div class="input-group">
+            <label for="algo-type">Traversal Algorithm:</label>
+            <select id="algo-type">
+                <option value="bfs">Breadth-First Search (BFS)</option>
+                <option value="dfs">Depth-First Search (DFS)</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="num-nodes">Number of Nodes (3-10):</label>
+            <input type="number" id="num-nodes" min="3" max="10" value="6">
+        </div>
+
+        <button id="start-visualizer-btn">Start Visualization</button>
+    </div>
+
+    <script>
+        document.getElementById('start-visualizer-btn').addEventListener('click', () => {
+            const algoType = document.getElementById('algo-type').value;
+            const numNodes = document.getElementById('num-nodes').value;
+
+            localStorage.setItem('algoType', algoType);
+            localStorage.setItem('numNodes', numNodes);
+
+            window.location.href = 'visualizer.html';
+        });
+    </script>
+
+    <footer>
+        Made by Hardik Jindal (Roll No. 2024UCA1878)
+    </footer>
+</body>
+</html>
