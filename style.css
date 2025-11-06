@@ -303,3 +303,36 @@ footer {
     color: #ecf0f1;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+/* --- New Styles for Pseudo-code Panel --- */
+
+#pseudocode-panel {
+    flex-basis: 30%; /* Give it a good amount of space */
+    min-width: 300px;
+}
+
+.pseudocode-box {
+    height: 400px; /* Same height as other panels */
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 15px;
+    overflow-y: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95em;
+    line-height: 1.6;
+}
+
+.pseudocode-box p {
+    margin: 0;
+    padding: 2px 5px;
+    border-radius: 3px;
+    transition: background-color 0.2s; /* Smooth highlight transition */
+    white-space: pre-wrap; /* Respects indentation */
+}
+
+/* This is the class we will add with JavaScript */
+.pseudocode-box p.highlight {
+    background-color: #FFFF00; /* Yellow highlight */
+    font-weight: bold;
+}

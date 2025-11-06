@@ -13,28 +13,35 @@
         <canvas id="graph-canvas" width="800" height="500"></canvas>
 
         <div class="auxiliary-panels">
+
             <div class="panel controls-panel">
-            <h3>Controls</h3>
-            <div class="button-group">
+                <h3>Controls</h3>
+                <div class="button-group">
 
-<label for="start-vertex-input">Start Vertex:</label>
-<select id="start-vertex-input">
-    </select>
+                    <label for="start-vertex-input">Start Vertex:</label>
+                    <select id="start-vertex-input">
+                        </select>
 
-                <hr>
+                    <hr>
 
-                <button id="start-auto-btn">Start Auto-Play</button>
-                <button id="pause-btn">Pause</button>
-                <button id="prev-step-btn">Previous Step</button>
-                <button id="next-step-btn">Next Step</button>
-                <button id="regenerate-graph-btn" class="danger-btn">Regenerate Graph</button>
-                
-                <hr>
-                
-                <label for="animation-speed">Animation Speed:</label>
-                <input type="range" id="animation-speed" min="100" max="2000" value="1600" step="100">
+                    <button id="start-auto-btn">Start Auto-Play</button>
+                    <button id="pause-btn">Pause</button>
+                    <button id="prev-step-btn">Previous Step</button>
+                    <button id="next-step-btn">Next Step</button>
+                    <button id="regenerate-graph-btn" class="danger-btn">Regenerate Graph</button>
+                    
+                    <hr>
+                    
+                    <label for="animation-speed">Animation Speed:</label>
+                    <input type="range" id="animation-speed" min="100" max="2000" value="1600" step="100">
+                </div>
             </div>
-        </div>
+
+            <div class="panel" id="pseudocode-panel">
+                <h3>Pseudo-code</h3>
+                <div id="pseudocode-display" class="pseudocode-box">
+                    </div>
+            </div>
 
             <div class="panel node-status-panel">
                 <h3>Node Status (Visited Array)</h3>
@@ -56,9 +63,10 @@
         </div>
     </div>
 
+    <script src="script.js"></script>
+
     <footer>
         Made by Hardik Jindal (Roll No. 2024UCA1878)
     </footer>
-    <script src="script.js"></script>
 </body>
 </html>
